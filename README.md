@@ -18,6 +18,8 @@ Measured with Node.js 24.18.0 and the included script:
 | 16.3.3 | browser | 1 | 288,044 B | 288,081 B | 288,215 B | 288,157 B | 701 B |
 | 16.3.3 | Googlebot | 1 | 288,044 B | 288,081 B | 288,215 B | 288,157 B | 701 B |
 
+The behavior also reproduces on `16.4.0-canary.8`: the Googlebot title begins at 288,256 B and `x-nextjs-postponed` is `1`.
+
 ## Run
 
 ```sh
